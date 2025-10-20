@@ -1,0 +1,230 @@
+{% extends 'base.html' %}
+{% block title %}Componentes - Aprender Imperium{% endblock %}
+{% block content %}
+<section class="learning-detail">
+  <header class="centered-stack">
+    <span class="section-tag">Componentes</span>
+    <h1>Entenda cada peça do hardware</h1>
+    <p>Uma visão geral para auxiliar escolhas assertivas na montagem ou upgrade do computador.</p>
+  </header>
+  <div class="learning-detail-body">
+    <div class="learning-video">
+      <div class="module-video-frame">
+        <iframe src="https://www.youtube.com/embed/QPGhh0Hpht0" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="learning-text">
+      <h2>Guia rápido</h2>
+      <p>Classificamos os principais componentes por nível de desempenho e cenário de uso.</p>
+      <ul>
+        <li><strong>Processadores:</strong> entenda núcleos, threads e cache.</li>
+        <li><strong>Placas de vídeo:</strong> saiba como comparar modelos e VRAM.</li>
+        <li><strong>Memórias:</strong> verifique compatibilidade, frequências e latências.</li>
+        <li><strong>Armazenamento:</strong> diferencie SSD, NVMe e HDD.</li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+<section class="learning-modules">
+  <article>
+    <div class="module-video-placeholder">
+      <div class="module-video-frame">
+
+  <iframe src="https://www.youtube.com/embed/xkftDUTKycg" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <h3>Processador/CPU</h3>
+    <p class="clamped">O desempenho de um processador depende da combinação entre IPC (instruções por ciclo), frequência sustentada e paralelismo (número de núcleos e threads), sempre limitados por temperatura e energia. A CPU executa bilhões de instruções por segundo, coordenadas por um relógio interno cuja frequência, medida em gigahertz (GHz), define quantos ciclos são completados a cada segundo. O desempenho real, porém, depende da frequência mantida sob carga — quedas por thermal throttling ou limitação de energia reduzem o clock efetivo.
+
+O IPC determina o quanto de trabalho é feito por ciclo; processadores com IPC maior entregam mais desempenho mesmo a clocks iguais. Assim, podemos resumir: desempenho ≈ IPC × frequência sustentada × núcleos aproveitados. Mais núcleos aumentam o rendimento em tarefas paralelas, enquanto threads lógicas (SMT/Hyper-Threading) otimizam o uso dos recursos internos. Em jogos, importa o desempenho por núcleo; em renderização, compilação ou multitarefas pesadas, o ganho vem da contagem total de núcleos.
+
+A cache acelera o acesso a dados, com níveis L1 (ultrarrápido), L2 (intermediário) e L3 (compartilhado). Já o controlador de memória (IMC) define o suporte a DDR4/DDR5, canais e frequências. Memórias rápidas e de baixa latência melhoram a resposta do sistema, especialmente quando há iGPU, que depende da banda da RAM.
+
+O TDP indica o dimensionamento térmico esperado, mas o consumo real varia conforme limites de potência e refrigeração. Um bom cooler e fluxo de ar permitem manter o boost por mais tempo.
+
+Antes de escolher, verifique socket, chipset, BIOS e compatibilidade de RAM/cooler. CPUs com iGPU e 4–6 núcleos bastam para uso geral; jogos pedem alto IPC e 6–8 núcleos; tarefas criativas exigem mais núcleos, memória e refrigeração robusta. Evite focar apenas em GHz ou marketing — equilíbrio entre CPU, GPU e resfriamento é o segredo para desempenho real.
+</p>
+    <button class="expand-btn">Ver mais!</button>
+  </article>
+
+  <article>
+    <div class="module-video-placeholder">
+      <div class="module-video-frame">
+  <iframe src="https://www.youtube.com/embed/XmyXoLXSxXY" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <h3>Placa mãe</h3>
+    <p class="clamped">A placa-mãe é o centro nervoso do computador, responsável por interligar todos os componentes — CPU, memória, GPU, armazenamento e periféricos — e garantir energia e comunicação estáveis entre eles. Seu desempenho e compatibilidade definem o que o sistema pode alcançar. A escolha depende do socket, do chipset, da qualidade do VRM, do suporte de memória, da distribuição PCIe/M.2, das interfaces de rede e USB e dos recursos da BIOS/UEFI.
+
+O socket deve ser compatível com o processador escolhido. O chipset define as funções extras: número de portas PCIe, M.2, SATA, USB, rede e suporte a overclock. Já o VRM regula a energia da CPU — mais importante que a contagem de fases é a eficiência dos MOSFETs e a dissipação térmica. Um VRM robusto mantém clocks altos sem instabilidade, principalmente em CPUs de muitos núcleos.
+
+A memória é limitada pelo padrão suportado (DDR4 ou DDR5), número de slots e topologia. Perfis XMP/EXPO permitem overclock automático, mas exigem estabilidade. Em placas com iGPU, o uso de dual-channel e memórias rápidas é crucial.
+
+O layout influencia a expansão: ATX oferece mais slots e conectores; micro-ATX e Mini-ITX equilibram tamanho e funcionalidade. Verifique espaço para coolers e GPUs grandes. Quanto à expansão PCIe, confirme gerações (3.0/4.0/5.0) e compartilhamentos, já que certos M.2 podem desativar portas SATA.
+
+Recursos adicionais como Ethernet 2.5 GbE, Wi-Fi 6/6E, USB-C e áudio isolado agregam valor, enquanto a BIOS com Flashback facilita atualizações sem CPU.
+
+Para jogos, busque PCIe 4.0, VRM com dissipadores e conectividade moderna. Para trabalho pesado, priorize múltiplos M.2, VRM reforçado e boas opções de rede. Evite comprar recursos desnecessários, ignorar QVL de memória ou misturar gabinete e placa incompatíveis. Uma boa placa-mãe garante longevidade, estabilidade e espaço para futuros upgrades.
+</p>
+    <button class="expand-btn">Ver mais!</button>
+  </article>
+
+  <article>
+    <div class="module-video-placeholder">
+      <div class="module-video-frame">
+  <iframe src="https://www.youtube.com/embed/wl8F6gBU72E" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <h3>Memória RAM</h3>
+    <p class="clamped">A memória RAM armazena temporariamente os dados e instruções em uso, fornecendo acesso ultrarrápido à CPU. O desempenho depende de três pilares: capacidade suficiente, largura de banda (frequência × número de canais) e latência (timings), todos limitados pelo controlador de memória da CPU (IMC) e pela topologia da placa-mãe. Se a RAM for insuficiente, o sistema recorre ao armazenamento secundário (swap), degradando severamente a performance — mesmo em SSDs NVMe.
+
+Capacidade é prioridade: 16 GB atendem bem a tarefas diárias; 16–32 GB cobrem jogos modernos; e 32–64 GB são indicados para edição, 3D e multitarefa pesada. Em DDR5, módulos de 24 GB e 48 GB são comuns e funcionam normalmente em dual-channel.
+
+O tipo de memória também importa. DDR5 oferece maior largura de banda e eficiência energética, mas latência em ciclos mais alta; o que realmente conta é a latência absoluta (em nanossegundos). Para jogos, menor latência ajuda; para cargas paralelas e iGPUs, mais banda é benéfico. A fórmula aproximada é:
+
+Latência(ns) ≈ (2000 × CL) / MT/s
+
+Por exemplo, CL16 @ 3200 MT/s ≈ 10 ns; CL30 @ 6000 MT/s ≈ 10 ns.
+
+Rodar em dual-channel dobra a banda útil, enquanto módulos dual rank aumentam o desempenho por melhor ocupação do controlador. Perfis XMP/EXPO aplicam automaticamente frequências e timings otimizados, mas requerem teste de estabilidade (MemTest86, TM5).
+
+Evite misturar marcas, latências ou tamanhos de módulos — isso gera instabilidade. Prefira kits pareados (ex.: 2×8 GB, 2×16 GB) e siga os slots recomendados (A2/B2).
+
+Para DDR4, 3200–3600 MT/s com CL baixo é ideal; para DDR5, 5600–6400 MT/s entregam ótimo equilíbrio. Verifique a QVL da placa-mãe e compatibilidade do IMC.
+
+Em resumo, capacidade, estabilidade e configuração correta de canais pesam mais que números de marketing — uma RAM bem ajustada garante fluidez, menor latência e maior eficiência geral do sistema.
+</p>
+    <button class="expand-btn">Ver mais!</button>
+  </article>
+
+  <article>
+    <div class="module-video-placeholder">
+      <div class="module-video-frame">
+  <iframe src="https://www.youtube.com/embed/zN5zHRPDhe0" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <h3>Fontes</h3>
+    <p class="clamped">A fonte de alimentação (PSU) é o núcleo elétrico do computador, responsável por converter a corrente alternada (AC) da tomada em corrente contínua (DC) estável nas linhas de +12 V, +5 V e +3,3 V, que alimentam CPU, GPU, drives e periféricos. A qualidade dessa conversão define a estabilidade, eficiência e segurança de todo o sistema.
+
+A eficiência energética é medida pela certificação 80 Plus, que indica o quanto da energia recebida é convertida em potência útil. Fontes Gold (≈90%) são o ponto ideal entre custo, eficiência e ruído; níveis superiores (Platinum/Titanium) garantem perdas mínimas e durabilidade ampliada.
+
+Internamente, boas fontes usam PFC ativo, topologia LLC + DC-DC e capacitores japoneses de 105 °C, garantindo tensão estável mesmo sob variação de carga intensa da GPU/CPU. Fontes genéricas, com regulação em grupo e capacitores baratos, sofrem com ripple alto e podem danificar componentes.
+
+A potência nominal deve cobrir a carga total do sistema com folga de 30–40%. Em PCs modernos, uma fonte 650–750 W Gold é suficiente para a maioria das configurações. O ponto ideal de operação fica entre 40–70% da carga, onde a eficiência e o silêncio são máximos.
+
+Modelos modulares permitem conectar apenas os cabos necessários, melhorando a ventilação. Verifique conectores: ATX 24 pinos (placa-mãe), EPS 8 pinos (CPU), PCIe 6+2 pinos ou 12VHPWR (GPU) e SATA/Molex. Evite dobrar adaptadores de 12VHPWR e use cabos certificados 16 AWG.
+
+Fontes de qualidade mantêm ripple < 50 mV, regulação de ±2% e incluem proteções OCP, OVP, UVP, OTP, OPP e SCP, que desligam o sistema em falhas elétricas.
+
+Na prática, opte por modelos Gold ou superiores, de marcas reconhecidas (Corsair RMx, Seasonic Focus, XPG Core Reactor). Dimensione corretamente, garanta ventilação e limpe periodicamente a ventoinha. Uma boa PSU não aumenta FPS, mas garante que tudo o resto funcione de forma estável e segura por muitos anos.</p>
+    <button class="expand-btn">Ver mais!</button>
+  </article>
+
+  <article>
+    <div class="module-video-placeholder">
+      <div class="module-video-frame">
+        <iframe src="https://www.youtube.com/embed/CKRO3NFWH8Y" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <h3>Gabinete/Resfriamento</h3>
+    <p class="clamped">O gabinete é o centro de gerenciamento térmico e estrutural do computador. Ele define o fluxo de ar, o nível de ruído e a compatibilidade física entre os componentes, influenciando diretamente o desempenho e a longevidade do sistema. A escolha ideal combina tamanho (ATX, micro-ATX, Mini-ITX), boa ventilação, suporte a radiadores e ventoinhas, e espaço interno adequado para GPU, PSU e cabos.
+
+Um gabinete bem projetado funciona como um túnel de ar eficiente: entradas frontais e inferiores empurram o ar frio, enquanto saídas traseiras e superiores expelem o ar quente. Frentes em malha (mesh) melhoram temperaturas; painéis sólidos ou de vidro restringem o fluxo e exigem ventoinhas mais rápidas, gerando mais ruído. O ideal é manter pressão positiva (mais entrada filtrada que saída), reduzindo a entrada de poeira.
+
+As ventoinhas são cruciais: modelos de 140 mm movem mais ar com menos ruído; já os de 120 mm oferecem maior pressão estática para radiadores e áreas restritas. Configurações equilibradas incluem 2–3 ventoinhas frontais (intake) e 1 traseira (exhaust), com adicionais no topo conforme o perfil térmico.
+
+Nos sistemas de resfriamento, coolers a ar oferecem simplicidade e durabilidade, enquanto AIOs (radiadores selados) garantem eficiência superior em cargas intensas. A montagem correta — especialmente a posição da bomba e do radiador — evita bolhas e ruído.
+
+Fatores acústicos e manutenção também contam: painéis sólidos reduzem ruído, mas aumentam temperatura; filtros de poeira removíveis e pés altos mantêm o interior limpo e ventilado. Controle via headers PWM/DC ou hubs de ventoinha permite ajustar curvas térmicas por sensor.
+
+Na prática, um mid-tower com frente mesh, suporte a radiador 240/360 mm e bom espaço para cabos atende à maioria dos builds. Evite erros como fluxo invertido, radiadores mal posicionados ou bloqueio de entradas por cabos. Um gabinete bem ventilado e limpo mantém o sistema frio, silencioso e eficiente por anos.</p>
+    <button class="expand-btn">Ver mais!</button>
+  </article>
+
+  <article>
+    <div class="module-video-placeholder">
+      <div class="module-video-frame">
+  <iframe src="https://www.youtube.com/embed/Q8FcdL20alA" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <h3>Armazenamento</h3>
+    <p class="clamped">O armazenamento define a rapidez e a confiabilidade do sistema, equilibrando latência, IOPS, largura de banda, durabilidade (TBW/DWPD) e capacidade. Cada tipo tem seu papel: HDDs oferecem custo baixo por gigabyte e grande volume, ideais para arquivos e backups; SSDs SATA reduzem drasticamente a latência e aceleram o sistema; SSDs NVMe entregam máximo desempenho em IOPS e taxa de transferência, tornando o sistema extremamente responsivo.
+
+HDDs usam discos magnéticos e operam com latência em milissegundos, sendo lentos em acessos aleatórios. SSDs SATA, baseados em NAND e interface AHCI, trabalham em microssegundos, com até 550 MB/s. Já SSDs NVMe usam o barramento PCIe e alcançam 3,5 GB/s (PCIe 3.0) a 14 GB/s (PCIe 5.0), com múltiplas filas paralelas e latência de dezenas de microssegundos.
+
+A NAND define desempenho e resistência: TLC é o padrão equilibrado; QLC oferece mais capacidade, mas menor endurance; SLC aparece apenas em cache. SSDs com DRAM mantêm tabelas internas, garantindo melhor consistência que modelos DRAMless, que dependem do Host Memory Buffer. É essencial deixar 5–10% do espaço livre para preservar desempenho.
+
+A dissipação térmica é crítica — SSDs NVMe sem heatsink podem sofrer throttling. HDDs modernos devem usar tecnologia CMR, evitando SMR em ambientes de gravação constante.
+
+Para uso prático: NVMe TLC DRAM (500 GB–1 TB) é ideal para sistema e jogos; HDD CMR grande (8–18 TB) serve para backups; NVMe 4.0/5.0 de alta banda é indicado para edição e renderização.
+
+Monitore sempre SMART, mantenha TRIM ativo e siga a regra 3-2-1 de backup. Armazenamento bem escolhido e monitorado garante desempenho, estabilidade e segurança dos dados.
+</p>
+    <button class="expand-btn">Ver mais!</button>
+  </article>
+
+  <article>
+    <div class="module-video-placeholder">
+      <div class="module-video-frame">
+  <iframe src="https://www.youtube.com/embed/qM_fWFF6lss" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <h3>Placa de Vídeo</h3>
+    <p class="clamped">O desempenho de uma GPU resulta da soma entre capacidade de processamento (shaders/ALUs), frequência sustentada, largura de banda e latência da VRAM, além da eficiência térmica, energética e dos drivers. A arquitetura define o número de unidades de sombreamento, caches e blocos dedicados (RT, Tensor ou Matrix Cores), que influenciam ray tracing, IA e upscaling.
+
+A frequência de clock varia dinamicamente conforme temperatura e limites de energia (TGP). Mais importante que o pico é o clock sustentado. A VRAM guarda texturas e buffers: se lotada, o sistema recorre à RAM/SSD e o desempenho cai. A banda depende do barramento (bits) e da velocidade da memória — por exemplo, 256 bits × 18 Gbps ≈ 576 GB/s. Jogos exigem cerca de 8 GB para 1080p, 12 GB para 1440p e 16 GB ou mais em 4K.
+
+Em resoluções baixas, o gargalo tende a ser a CPU; em 1440p/4K, a GPU limita. Estabilidade de frametime é mais importante que FPS máximo, e monitores com VRR suavizam variações. Tecnologias como DLSS, FSR e XeSS aumentam FPS reconstruindo a imagem; Frame Generation adiciona quadros sintéticos, mas não reduz input lag sem Reflex/Anti-Lag.
+
+A alimentação precisa seguir os picos do TGP, com cabos dedicados (8-pin ou 12VHPWR) e PSU dimensionada com 30–50% de folga. Mantenha bom resfriamento: triple-fan é silencioso, blower serve para espaços pequenos, e AIOs dissipam calor intensivo.
+
+Na escolha: 1080p competitivo pede GPUs médias com VRAM ≥ 8 GB; 1440p requer intermediárias; 4K/RT demanda topo de linha com grande largura de banda. Atualize BIOS, drivers e valide temperaturas — uma GPU bem refrigerada e ajustada mantém desempenho estável e silencioso por anos.</p>
+    <button class="expand-btn">Ver mais!</button>
+  </article>
+</section>
+
+
+<div class="popup-overlay" id="popup">
+  <div class="popup-content">
+    <span class="close-btn" id="closePopup">&times;</span>
+    <div class="popup-video" id="popupVideo"></div>
+    <div class="popup-text" id="popupText"></div>
+  </div>
+</div>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const popup = document.getElementById('popup');
+  const popupVideo = document.getElementById('popupVideo');
+  const popupText = document.getElementById('popupText');
+  const closePopup = document.getElementById('closePopup');
+
+  document.querySelectorAll('.expand-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const article = btn.closest('article');
+      const video = article.querySelector('iframe').outerHTML;
+      const text = article.querySelector('p').innerText;
+
+      popupVideo.innerHTML = video;
+      popupText.innerText = text;
+      popup.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  closePopup.addEventListener('click', () => {
+    popup.style.display = 'none';
+    popupVideo.innerHTML = '';
+    popupText.innerHTML = '';
+    document.body.style.overflow = 'auto';
+  });
+
+  popup.addEventListener('click', (e) => {
+    if (e.target === popup) closePopup.click();
+  });
+});
+</script>
+{% endblock %}
